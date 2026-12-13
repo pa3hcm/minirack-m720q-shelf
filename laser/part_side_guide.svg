@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="179.15mm" height="22.15mm" viewBox="0 0 179.15 22.15">
+<title>side_guide</title>
+<rect x="0" y="0" width="179.15" height="22.15" fill="none" stroke="#0000ff" stroke-width="0.1" id="sheet-outline-DO-NOT-CUT"/>
+<g id="cut" fill="none" stroke="#ff0000" stroke-width="0.1">
+<path d="M35.150,13.150 L144.000,13.150 L144.000,17.150 L164.150,17.150 L164.150,13.150 L174.150,13.150 L174.150,5.000 L8.044,5.000 L5.000,8.044 L5.000,13.150 L15.000,13.150 L15.000,17.150 L35.150,17.150 Z"/>
+</g>
+</svg>

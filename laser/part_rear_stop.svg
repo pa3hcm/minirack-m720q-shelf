@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="30.65mm" height="24.15mm" viewBox="0 0 30.65 24.15">
+<title>rear_stop</title>
+<rect x="0" y="0" width="30.65" height="24.15" fill="none" stroke="#0000ff" stroke-width="0.1" id="sheet-outline-DO-NOT-CUT"/>
+<g id="cut" fill="none" stroke="#ff0000" stroke-width="0.1">
+<path d="M23.900,15.150 L25.650,15.150 L25.650,9.000 L20.160,9.000 L20.160,5.000 L5.000,5.000 L5.000,11.150 L9.000,11.150 L9.000,15.150 L17.750,15.150 L17.750,19.150 L23.900,19.150 Z"/>
+</g>
+</svg>
